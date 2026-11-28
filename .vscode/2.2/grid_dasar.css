@@ -1,0 +1,13 @@
+.container{
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+    grid-template-rows: 100px 100px;
+    gap: 10px;
+}
+.container>div {
+    border: 2px solid #e21d1d;
+    border-radius: 5px;
+    background-color: #f18e8e;
+    padding: lem;
+    color: #570607;
+}

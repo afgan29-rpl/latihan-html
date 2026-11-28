@@ -1,0 +1,36 @@
+body{
+    background-color: black;
+}
+.tombol {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: red;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.tombol:hover {
+    background-color: white;
+    transform: scale(1.1);
+}
+input:focus {
+    border: 2px solid rgb(0, 0, 0);
+    outline: none;
+    background-color: white;
+}
+.tombol:active {
+    background-color: white;
+    transform: scale(0.95);
+}
+h2{
+    color: white;
+}
+.teks{
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    font-size: 16px;
+    
+}

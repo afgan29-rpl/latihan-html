@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower World 3D</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+        }
+    }
+    </script>
+</head>
+<body>
+
+    <div id="hud">
+        <h1>🌸 FLOWER WORLD</h1>
+        <p>Flower Index: <span id="progress">0/12</span></p>
+        <div class="progress-bg">
+            <div id="progressBar"></div>
+        </div>
+        <p id="percentage">0% Complete</p>
+    </div>
+
+    <div id="indexPanel">
+        <h2>🌷 Flower Index</h2>
+        <div id="flowerList"></div>
+    </div>
+
+    <div id="message">Jelajahi dunia dan temukan bunga!</div>
+
+    <div id="controls">
+        <p>W A S D = Bergerak</p>
+        <p>SHIFT = Berlari</p>
+        <p>E = Ambil bunga</p>
+        <p>Mouse = Mengatur kamera</p>
+    </div>
+
+    <script type="module" src="game.js"></script>
+</body>
+</html>
